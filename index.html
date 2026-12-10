@@ -123,6 +123,26 @@
                 </p>
 
                 <button type="submit">Enviar Avistamiento al Archivo</button>
+            <form action="archivo.html" method="GET">
+    <label for="apodo">Tu apodo de observador:</label><br>
+    <input type="text" id="apodo" name="apodo" required><br><br>
+
+    <label for="parecido">¿A qué se parecía la nube?</label><br>
+    <input type="text" id="parecido" name="parecido" required><br><br>
+
+    <label for="tipo">Tipo de nube:</label><br>
+    <select id="tipo" name="tipo">
+        <option value="Cúmulo">Cúmulo</option>
+        <option value="Cirro">Cirro</option>
+        <option value="Estrato">Estrato</option>
+        <option value="Cumulonimbo">Cumulonimbo</option>
+        <option value="No estoy seguro">No estoy seguro</option>
+    </select><br><br>
+
+    <label for="notas">Notas adicionales:</label><br>
+    <textarea id="notas" name="notas"></textarea><br><br>
+
+    <button type="submit">Enviar Avistamiento al Archivo</button>
             </form>
         </section>
     </main>
