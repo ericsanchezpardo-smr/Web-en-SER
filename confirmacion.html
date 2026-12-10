@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Avistamiento Registrado - El Club de los Cazadores de Nubes</title>
+</head>
+<body>
+
+    <header>
+        <h1>El Club de los Cazadores de Nubes</h1>
+        <p><em>Archivo Oficial de Avistamientos Efímeros</em></p>
+        <hr>
+    </header>
+
+    <main>
+        <h2>¡Avistamiento recibido en el archivo!</h2>
+        <p>Gracias por tomarte el tiempo de mirar hacia arriba. Hemos guardado los detalles de tu observación en nuestros registros:</p>
+
+        <fieldset>
+            <legend><strong>Ficha del Avistamiento</strong></legend>
+            <ul>
+                <li><strong>Apodo del observador:</strong> <span id="dato-apodo">Anónimo</span></li>
+                <li><strong>Parecido de la nube:</strong> <span id="dato-parecido">No especificado</span></li>
+                <li><strong>Tipo de nube:</strong> <span id="dato-tipo">No especificado</span></li>
+                <li><strong>Notas adicionales:</strong> <span id="dato-notas">Sin notas</span></li>
+            </ul>
+        </fieldset>
+
+        <br>
+        <p>
+            <a href="index.html">&larr; Volver al club para seguir mirando el cielo</a>
+        </p>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 El Club de los Cazadores de Nubes. Página construida 100% con HTML puro, sin estilos CSS ni distracciones.</p>
+    </footer>
+  
+    <script>
+        const parametros = new URLSearchParams(window.location.search);
+
+        const apodo = parametros.get('apodo');
+        const parecido = parametros.get('parecido');
+        const tipo = parametros.get('tipo');
+        const notas = parametros.get('notas');
+
+        if (apodo) document.getElementById('dato-apodo').textContent = apodo;
+        if (parecido) document.getElementById('dato-parecido').textContent = parecido;
+        if (tipo) document.getElementById('dato-tipo').textContent = tipo;
+        if (notas) document.getElementById('dato-notas').textContent = notas;
+    </script>
+
+</body>
+</html>
